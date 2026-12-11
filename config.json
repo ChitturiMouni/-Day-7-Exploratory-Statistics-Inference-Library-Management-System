@@ -1,0 +1,15 @@
+{
+    "data_file": "data/library_borrowing.csv",
+    "output_dir": "outputs",
+    "significance_level": 0.05,
+    "scatter_x": "month",
+    "scatter_y": "books_borrowed",
+    "boxplot_category": "membership_type",
+    "boxplot_value": "borrowing_days",
+    "groups": [
+        "Student",
+        "Faculty",
+        "Public"
+    ],
+    "random_seed": 42
+}

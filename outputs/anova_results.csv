@@ -1,0 +1,2 @@
+test,f_statistic,p_value,significance_level,conclusion
+One-way ANOVA,11.17040062479993,2.7000413221510204e-05,0.05,Reject the null hypothesis: at least one group mean differs.

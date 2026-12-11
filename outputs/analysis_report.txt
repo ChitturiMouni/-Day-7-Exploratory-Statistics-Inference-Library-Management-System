@@ -1,0 +1,4 @@
+LIBRARY MANAGEMENT SYSTEM - EXPLORATORY STATISTICS\nRecords analyzed: 180\nSignificance level: 0.05\n\nGROUP STATISTICS\nmembership_type  count  mean_days  median_days  standard_deviation  skewness
+        Student     60   7.591167        6.840            3.340501  2.039708
+        Faculty     60   6.432333        5.970            3.585702  1.556544
+         Public     60   9.177333        8.705            2.565909  1.483266\n\nONE-WAY ANOVA\nF-statistic: 11.1704\np-value: 2.70004e-05\nReject the null hypothesis: at least one group mean differs.\n\nInterpretation: skewness describes distribution asymmetry; positive values indicate a longer right tail.\nANOVA tests mean differences across groups; it does not identify which pairs differ.
